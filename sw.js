@@ -1,7 +1,8 @@
 const precache = [
   "apple-touch-icon.png",
-  "assets/index-B_8lojYc.css",
-  "assets/index-DWEKjxRr.js",
+  "assets/index-BEbi-lKp.css",
+  "assets/index-Dj4xmugd.js",
+  "assets/menu-photos-DUDKuvoH.jpg",
   "favicon.svg",
   "icon-192.png",
   "icon-512.png",
@@ -12,7 +13,7 @@ const precache = [
 ]
 const scope = new URL(self.registration.scope)
 const cachePrefix = `academy-food-ios:${scope.href}::`
-const cacheName = `${cachePrefix}ff568cdeedeaffb23628`
+const cacheName = `${cachePrefix}b7738f1c19ae99f54fb1`
 const indexAlias = new URL('index.html', scope)
 // Some static hosts redirect index.html to the directory URL.
 const assets = new Set(precache.map((path) => path === 'index.html' ? scope.href : new URL(path, scope).href))
